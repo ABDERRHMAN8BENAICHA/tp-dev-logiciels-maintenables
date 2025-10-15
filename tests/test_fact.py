@@ -1,6 +1,7 @@
+import pytest
+
 from src.fact import fact
 
-
-def test_fact_0_return_1():
-    assert fact(0) == 1
-
+@pytest.mark.parametrize("n", [0, 1])
+def test_fact_0_or_1_return_1(n):
+    assert fact(n) == 1
