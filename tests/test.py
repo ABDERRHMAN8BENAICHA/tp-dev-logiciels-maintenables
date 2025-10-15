@@ -1,4 +1,4 @@
-from tests.fact import fact
+from src.fact import fact
 
 
 def test():
