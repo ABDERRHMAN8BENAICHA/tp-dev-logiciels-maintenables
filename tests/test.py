@@ -1,5 +1,6 @@
+from tests.fact import f
+
+
 def test():
     f()
 
-def f():
-    pass
