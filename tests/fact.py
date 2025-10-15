@@ -1,2 +1,2 @@
-def fact(n):
+def fact(n: int) -> int:
     pass
