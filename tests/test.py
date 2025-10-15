@@ -1,6 +1,6 @@
-from tests.fact import f
+from tests.fact import fact
 
 
 def test():
-    f()
+    fact(0)
 
